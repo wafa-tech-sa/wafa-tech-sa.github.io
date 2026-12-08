@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وفا للدعم والصيانة التقنية</title>
+<meta name="claude:search" content="Company website for a small IT support and maintenance establishment in Makkah, Saudi Arabia. Visitors read about its services, registration details and contact information in Arabic with an English summary. A one-page business site with a teal and green brand, an illustrated workstation scene and service cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, trustworthy local technician — clear and plain.
+   IDEA: a service desk ticket card — each service is a ticket you can raise.
+   PICTURE: a layered workstation scene: monitor, laptop and network nodes being tuned.
+   COLOUR and TYPE: brand teal #0B4F6C dominant, green #1A936F support, warm sand accent; IBM Plex Sans Arabic.
+   LAYOUT: teal hero band with scene, white services grid, sand info band, teal contact footer. */
+:root{color-scheme:light dark;--teal:#0B4F6C;--green:#1A936F;--sand:light-dark(#F4EFE6,#1f2a30);--bg:light-dark(#ffffff,#0f1a20);--ink:light-dark(#14232c,#e8f0f3);--mute:light-dark(#4d5f69,#a9bcc5);--line:light-dark(#dde6ea,#24343c);--card:light-dark(#ffffff,#15232b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.2;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,36px);color:var(--teal)}
+:root[data-theme=dark] h2{color:#7fc4dc}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--teal);color:#fff;padding:14px max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:46px;background:#fff;border-radius:10px;padding:4px 8px}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:500}
+.top nav a:hover,.top nav a:focus-visible{background:rgba(255,255,255,.14);outline:none}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="وفا للدعم والصيانة التقنية"><img src="logo.png" alt="شعار وفا"></a>
+    <nav aria-label="أقسام الموقع"><a href="#services">خدماتنا</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a></nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--teal);color:#fff;padding-top:clamp(20px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.08}
+.hero p{font-size:17px;max-width:34em;color:#d7ecf3;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;font:inherit;cursor:pointer}
+.btn.p{background:var(--green);color:#fff}.btn.s{background:rgba(255,255,255,.12);color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.scene{width:100%;height:auto;display:block}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:#bfe0ea}
+.chips span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 12px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.scene{max-width:520px;margin:0 auto}}
+</style>
+<section class="band hero" id="home">
+  <div class="wrap">
+    <div>
+      <h1>دعم وصيانة تقنية لأجهزتك وشبكتك في مكة المكرمة</h1>
+      <p>مؤسسة وفا ناجي علي الرميح التجارية تقدّم للأفراد والمنشآت الصغيرة والمتوسطة خدمات صيانة الحواسيب، والدعم الفني في الموقع وعن بُعد، وتجهيز الشبكات، لتبقى أعمالك تعمل دون توقف.</p>
+      <div class="cta"><a class="btn p" href="#contact">اطلب خدمة</a><a class="btn s" href="#services">تعرّف على خدماتنا</a></div>
+      <div class="chips"><span>دعم في الموقع</span><span>دعم عن بُعد</span><span>عقود صيانة دورية</span></div>
+    </div>
+    <svg class="scene" viewBox="0 0 520 400" role="img" aria-label="رسم توضيحي لمحطة عمل وحاسوب محمول وشبكة يجري ضبطها">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c6d8f"/><stop offset="1" stop-color="#0a3f57"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f7f1"/><stop offset="1" stop-color="#bfe8d7"/></linearGradient>
+      </defs>
+      <ellipse cx="260" cy="360" rx="230" ry="26" fill="#083447"/>
+      <rect x="40" y="300" width="440" height="22" rx="6" fill="#0d5a7a"/>
+      <rect x="40" y="300" width="440" height="5" rx="2" fill="#2a86a8"/>
+      <rect x="110" y="70" width="250" height="170" rx="14" fill="url(#g1)"/>
+      <rect x="124" y="84" width="222" height="136" rx="8" fill="url(#scr)"/>
+      <g fill="#0B4F6C"><rect x="140" y="102" width="90" height="10" rx="5"/><rect x="140" y="122" width="150" height="8" rx="4" opacity=".45"/><rect x="140" y="138" width="130" height="8" rx="4" opacity=".45"/></g>
+      <g transform="translate(140 160)"><rect width="190" height="44" rx="8" fill="#ffffff"/><circle cx="22" cy="22" r="10" fill="#1A936F"/><path d="M17 22l4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="42" y="14" width="110" height="7" rx="3.5" fill="#0B4F6C"/><rect x="42" y="27" width="80" height="6" rx="3" fill="#0B4F6C" opacity=".4"/></g>
+      <rect x="218" y="240" width="34" height="44" fill="#0a3f57"/><rect x="180" y="282" width="110" height="18" rx="6" fill="#0d5a7a"/>
+      <g transform="translate(300 214)"><path d="M10 0h140a8 8 0 0 1 8 8v66H2V8a8 8 0 0 1 8-8z" fill="#e6eef2"/><rect x="12" y="10" width="136" height="58" rx="4" fill="#123b4f"/><path d="M-14 74h188l-10 14H-4z" fill="#c9d7de"/><g stroke="#7fd3b0" stroke-width="3" fill="none" stroke-linecap="round"><path d="M28 50l14-14 12 10 18-22 16 12"/></g><circle cx="120" cy="30" r="9" fill="#F2C14E"/></g>
+      <g stroke="#7fd3b0" stroke-width="2.5" opacity=".9" fill="none"><path d="M70 120 L110 150"/><path d="M70 120 L60 200"/><path d="M60 200 L110 220"/><path d="M420 60 L360 100"/><path d="M420 60 L470 130"/></g>
+      <g><circle cx="70" cy="120" r="14" fill="#1A936F"/><circle cx="60" cy="200" r="11" fill="#F2C14E"/><circle cx="420" cy="60" r="13" fill="#1A936F"/><circle cx="470" cy="130" r="10" fill="#F2C14E"/></g>
+      <g transform="translate(398 150) rotate(-35)"><rect x="-6" y="0" width="12" height="78" rx="6" fill="#F2C14E"/><path d="M-18 -6a18 18 0 1 0 36 0l-8 0 0 10-20 0 0-10z" fill="#e6eef2"/></g>
+    </svg>
+  </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.t{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.t .ic{width:46px;height:46px;border-radius:12px;background:light-dark(#e3f3ec,#173a30);display:grid;place-items:center}
+.t h3{font-size:19px}.t p{margin:0;color:var(--mute)}
+.t small{color:var(--green);font-weight:500;direction:ltr;text-align:end}
+.lead{color:var(--mute);max-width:46em;margin:10px 0 0}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>خدماتنا</h2>
+    <p class="lead">نخدم المكاتب والمحلات التجارية والمنشآت الصغيرة والمتوسطة والأفراد في مكة المكرمة وما حولها.</p>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<style>
+.info{background:var(--sand)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin-top:20px}
+.info p{margin:0 0 14px}
+.en{direction:ltr;text-align:left;color:var(--mute);font-size:15px;border-top:1px solid var(--line);padding-top:14px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:15px}
+td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--teal);font-weight:700;width:42%}
+:root[data-theme=dark] td:first-child{color:#7fc4dc}
+.num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band info" id="about">
+  <div class="wrap">
+    <h2>من نحن</h2>
+    <div class="grid2">
+      <div>
+        <p>مؤسسة وفا ناجي علي الرميح التجارية مؤسسة سعودية فردية مقرها مكة المكرمة، مقيدة في السجل التجاري منذ عام 2021م، وتعمل في مجال تقنية المعلومات من خلال نشاط تقديم خدمات الدعم والصيانة التقنية.</p>
+        <p>يضم فريقنا فني دعم تقنية معلومات يتولى أعمال الصيانة والدعم والتركيب، وأخصائي تسويق يتولى التواصل مع العملاء وتنظيم الطلبات.</p>
+        <p class="en">Wafa Naji Ali Alrumaih Establishment is a Saudi sole proprietorship based in Makkah, registered in the Commercial Register since 2021. It provides IT support and maintenance services to individuals and small and medium businesses: computer and peripheral maintenance, on-site and remote technical support, network installation and maintenance, operating system and software installation, and periodic maintenance contracts.</p>
+      </div>
+      <table aria-label="بيانات المؤسسة">
+        <tr><td>الاسم التجاري</td><td>مؤسسة وفا ناجي علي الرميح التجارية</td></tr>
+        <tr><td>الكيان</td><td>مؤسسة فردية</td></tr>
+        <tr><td>الرقم الوطني الموحد</td><td><span class="num">7026040233</span></td></tr>
+        <tr><td>النشاط</td><td>تقديم خدمات الدعم والصيانة التقنية</td></tr>
+        <tr><td>المقر</td><td>حي المحمدية، مكة المكرمة</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--teal);color:#fff}
+.foot h2{color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.c{background:rgba(255,255,255,.08);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.c b{color:#bfe0ea;font-weight:500;font-size:14px}
+.c .v{font-size:19px;font-weight:700;overflow-wrap:anywhere}
+.c button{align-self:flex-start;margin-top:6px;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;cursor:pointer}
+.c button:focus-visible{outline:3px solid #fff}
+.legal{margin-top:28px;font-size:13px;color:#bfe0ea;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band foot" id="contact">
+  <div class="wrap">
+    <h2>تواصل معنا</h2>
+    <div class="cards">
+      <div class="c"><b>الجوال</b><a class="v num" href="tel:+966545666846">0545666846</a><button type="button" data-copy="0545666846">نسخ الرقم</button></div>
+      <div class="c"><b>البريد الإلكتروني</b><a class="v num" href="mailto:a1135859708@gmail.com">a1135859708@gmail.com</a><button type="button" data-copy="a1135859708@gmail.com">نسخ البريد</button></div>
+      <div class="c"><b>العنوان</b><span class="v">5614 الظهير، حي المحمدية، مكة المكرمة 24353</span></div>
+    </div>
+    <div class="legal"><span>© 2026 مؤسسة وفا ناجي علي الرميح التجارية</span><span>الرقم الوطني الموحد <span class="num">7026040233</span></span></div>
+  </div>
+</section>
+
+<script>
+{
+const icon=p=>`<span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1A936F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></span>`;
+const S=[
+ ['صيانة الحواسيب والأجهزة الطرفية','تشخيص الأعطال وإصلاحها للحواسيب المكتبية والمحمولة والطابعات والملحقات.','Computer & peripheral maintenance','<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>'],
+ ['الدعم الفني في الموقع وعن بُعد','حل المشكلات التقنية اليومية في موقعك أو عبر أدوات الوصول الآمن عن بُعد.','On-site & remote technical support','<path d="M4 14a8 8 0 0 1 16 0"/><rect x="2" y="14" width="4" height="6" rx="1"/><rect x="18" y="14" width="4" height="6" rx="1"/>'],
+ ['تركيب الشبكات وصيانتها','تجهيز الشبكات السلكية واللاسلكية للمكاتب الصغيرة وضبط الراوترات ونقاط الوصول.','Network setup & maintenance','<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/>'],
+ ['تثبيت الأنظمة والبرمجيات','تثبيت أنظمة التشغيل والبرامج المرخّصة وتحديثها وضبط إعداداتها.','OS & software installation','<path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 21h16"/>'],
+ ['النسخ الاحتياطي وحماية الأجهزة','إعداد النسخ الاحتياطي وبرامج الحماية وأفضل الممارسات الأساسية لأمن المعلومات.','Backup & endpoint protection','<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>'],
+ ['عقود الصيانة الدورية','زيارات وفحوصات دورية للمنشآت باشتراك شهري أو سنوي.','Periodic maintenance contracts','<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>']
+];
+document.getElementById('svc').innerHTML=S.map(([t,d,e,p])=>`<article class="t">${icon(p)}<h3>${t}</h3><p>${d}</p><small>${e}</small></article>`).join('');
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const old=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='تم النسخ'}catch(e){b.textContent=b.dataset.copy}setTimeout(()=>b.textContent=old,1800)}));
+}
+</script>
+</body>
+</html>
